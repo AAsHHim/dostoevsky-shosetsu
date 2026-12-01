@@ -1,0 +1,16 @@
+{
+  "libraries": [],
+  "scripts": [
+    {
+      "name": "Dostoevsky Classics",
+      "fileName": "DostoevskyClassics",
+      "imageURL": "https://standardebooks.org/images/favicons/favicon-64x64.png",
+      "id": 159672041,
+      "lang": "en",
+      "ver": "1.0.0",
+      "libVer": "1.0.0",
+      "md5": "3d30ae88375b8cff8517cc161880247d"
+    }
+  ],
+  "styles": []
+}
